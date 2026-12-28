@@ -482,7 +482,7 @@
         </figure>
         <div class="slots reveal">
           <h3>Tenemos lugar para dos proyectos este trimestre.</h3>
-          <p>Cuéntanos qué necesitas y respondemos en menos de 24 horas.</p>
+          <p>Contanos qué necesitás y respondemos en menos de 24 horas.</p>
           <a class="btn" href="#contacto">Agendar una llamada →</a>
         </div>
       </aside>
@@ -540,7 +540,7 @@
     <div class="wrap contact-grid">
       <div class="reveal">
         <span class="tag">04 · Contacto</span>
-        <h2 class="display">Cuéntanos qué quieres <span class="cut">decir.</span></h2>
+        <h2 class="display">Contanos qué querés <span class="cut">decir.</span></h2>
         <p class="contact-lead">Una frase alcanza para empezar. Te respondemos con preguntas, no con un presupuesto genérico.</p>
       </div>
       <form id="form" class="reveal" novalidate>
@@ -550,7 +550,7 @@
         <label>Email
           <input type="email" name="email" autocomplete="email" required>
         </label>
-        <label>¿Qué necesitas?
+        <label>¿Qué necesitás?
           <textarea name="mensaje" required></textarea>
         </label>
         <button class="btn solid" type="submit">Enviar mensaje →</button>
@@ -625,12 +625,12 @@
     e.preventDefault();
     const missing = [...form.elements].find(el => el.required && !el.value.trim());
     if (missing) {
-      status.textContent = 'Completa todos los campos para continuar.';
+      status.textContent = 'Completá todos los campos para continuar.';
       missing.focus();
       return;
     }
     if (!form.email.checkValidity()) {
-      status.textContent = 'Revisa que el email esté bien escrito.';
+      status.textContent = 'Revisá que el email esté bien escrito.';
       form.email.focus();
       return;
     }
